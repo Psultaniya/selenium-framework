@@ -1,0 +1,13 @@
+<suite name="Suite">
+
+
+  <listeners>
+    <listener class-name="CommonUtility.TestListner"/>
+  </listeners>
+  
+  <test name="SearchTest">
+    <classes>
+      <class name="Scripts.Test2_SearchUsingPage"/>
+    </classes>
+  </test>
+</suite>
